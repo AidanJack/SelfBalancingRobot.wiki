@@ -28,3 +28,6 @@ When I began working on this robot, the electrical component was what scared me 
 * General Circuitry
 * LIPO Battery Safety
 * CAD
+
+# Conclusion
+Despite the the robots functionality being very hit or miss right at the moment, I am very happy that I decided to tackle this project as I have learned and experienced so many things which I would never have discovered other wise. I already have a plan to improve performance along with new and exciting projects to learn through.
