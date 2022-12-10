@@ -1,8 +1,12 @@
 ### Early Hardware Version
-![PXL_20221104_133320361](https://user-images.githubusercontent.com/64502681/206864897-e45144c7-a6b9-4f43-8941-76dab72fba95.jpg)
+<img src="https://user-images.githubusercontent.com/64502681/206869106-8e4ef391-75cc-465c-bf2e-4157142119e1.jpg" width=30% height=30%>
+
+Figure 1: Initial Hardware Version containing only the body and motors.
 
 ### Final Hardware Version
-![PXL_20221210_155813791](https://user-images.githubusercontent.com/64502681/206864908-a4ab2a54-4a83-4ebe-b86d-ed38c0b4bc4b.jpg)
+<img src="https://user-images.githubusercontent.com/64502681/206864908-a4ab2a54-4a83-4ebe-b86d-ed38c0b4bc4b.jpg" width=30% height=30%>
+
+Figure 2: Final Hardware Version which extends the initial version with the addition of the wheels.
 
 #### Components
 * 3 x Wood Slates
