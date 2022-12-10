@@ -1,9 +1,13 @@
 ### Early Hardware Version
+The idea to create a structure such as this for the robot came from a few videos I has seen on YouTube such as [this](https://www.youtube.com/watch?v=I6z26LVu5y0&t=180s) when I was initially researching self balancing robots. I thought that for this purpose, this structure would provide enough space for all the components as well and provide a large surface on top which would allow for demonstrations where I could placed heavy objects on top of the robot to be balanced.
+
 <img src="https://user-images.githubusercontent.com/64502681/206869106-8e4ef391-75cc-465c-bf2e-4157142119e1.jpg" width=30% height=30%>
 
 Figure 1: Initial Hardware Version containing only the body and motors.
 
 ### Final Hardware Version
+The final version of the hardware only differs from the initial with the addition of the wheels. These wheels however gave me quite the challenge in finding a wheel which would both work and fit within my budget. For more details regarding sourcing of the wheels, visit the Challenges section below. Something to note is that I have included in this repo under the CADFiles folder the .stl file for the 3D printed wheels.
+
 <img src="https://user-images.githubusercontent.com/64502681/206864908-a4ab2a54-4a83-4ebe-b86d-ed38c0b4bc4b.jpg" width=30% height=30%>
 
 Figure 2: Final Hardware Version which extends the initial version with the addition of the wheels.
